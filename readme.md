@@ -28,3 +28,12 @@ cd drugs-to-avoid-backend
 mvn clean install
 mvn spring-boot:run
 ```
+
+## 📦 Distribuibles
+
+Los binarios de despliegue no se versionan en el repositorio:
+
+- **Base de datos**: [MariaDB 11.4.2 (Windows x64, MSI)](https://mariadb.org/download/?t=mariadb&p=mariadb&r=11.4.2&os=windows&cpu=x86_64&pkg=msi&m=fe).
+  El esquema y los datos iniciales están en `distribuibles/BD_INICIAL.sql` (y `db.sql`).
+- **API (JAR ejecutable)**: se genera con `./mvnw clean package` → `target/API-isbalanced-0.0.1-SNAPSHOT.jar`
+  y se ejecuta con `java -jar target/API-isbalanced-0.0.1-SNAPSHOT.jar`.

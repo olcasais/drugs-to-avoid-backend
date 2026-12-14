@@ -35,3 +35,7 @@ build/
 src/main/resources/chromedriver.exe
 scraping.txt
 extraerPares.sh
+
+### Distribuibles (no versionados)
+distribuibles/*.msi
+distribuibles/*.jar
