@@ -20,7 +20,7 @@ Este backend proporciona servicios RESTful para una aplicación que informa sobr
 
 1. Clona el repositorio:
 ```
-git clone https://github.com/megahelio/drugs-to-avoid-backend.git
+git clone https://github.com/olcasais/drugs-to-avoid-backend.git
 cd drugs-to-avoid-backend
 ```
 2. Compila y ejecuta la aplicación:
